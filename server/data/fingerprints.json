@@ -1,0 +1,31 @@
+{
+  "fp_shruti_a753": {
+    "id": "fp_shruti_a753",
+    "name": "SHRUTI",
+    "role": "Administrator",
+    "finger": "Right Index",
+    "enrolled_at": "2026-11-02 22:30:12",
+    "auth_mode": "biometric",
+    "print_hash": "BIO_A2052B5BAF8F"
+  },
+  "fp_trupti_ec2c": {
+    "id": "fp_trupti_ec2c",
+    "name": "Trupti",
+    "role": "Family Member",
+    "finger": "Right Index",
+    "enrolled_at": "2026-11-03 14:16:31",
+    "auth_mode": "biometric",
+    "credential_id": "BIO_41287B9A120B43E7",
+    "print_hash": "BIO_AD49BFB894FC"
+  },
+  "fp_dhanshri_353e": {
+    "id": "fp_dhanshri_353e",
+    "name": "Dhanshri",
+    "role": "Family Member",
+    "finger": "Right Index",
+    "enrolled_at": "2026-11-03 14:37:35",
+    "auth_mode": "biometric",
+    "credential_id": "BIO_F96C51C2AE2E4A22",
+    "print_hash": "BIO_3C69AF024C61"
+  }
+}
